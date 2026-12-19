@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Основная ветка");
+﻿Console.WriteLine("Программа работает");
