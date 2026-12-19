@@ -1,1 +1,1 @@
-﻿Console.WriteLine("Основная ветка");
+﻿Console.WriteLine("Изменения от второго пользователя");
